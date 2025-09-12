@@ -1,18 +1,24 @@
-# Starter project
+#Temporal Hello World
 
-This is an empty project that is scaffolded out when you run `npx @temporalio/create@latest ./myfolder` and choose the `empty` option.
+This is a sample hello-world application written using Temporal Typescript SDK
 
-- Add your Activity Definitions to `src/activities.ts`.
-- Add your Workflow Definitions to `src/workflows.ts`.
+- Activity Definitions are defined in `src/activities.ts`.
+- Workflow Definitions are defined in  to `src/workflows.ts`.
 - Set your task queue name in `src/shared.ts`.
-- Modify the `src/client.ts` file and replace `YOUR_WORKFLOW` with the name of your Workflow.
-- Add Activity and Workflow tests to the `src/mocha` directory in files with the extension `.test.ts`.
+
 
 ## Running the code
 
 Install dependencies with `npm install`.
 
-Run `temporal server start-dev` to start [Temporal Server](https://github.com/temporalio/cli/#installation).
+## Connect to Local Dev Temporal Server
+
+Run `temporal server start-dev` to start local [Temporal Server](https://github.com/temporalio/cli/#installation).
+Ensure USE_CLOUD environment variable is set to N in .env file.
+
+## Connect to Temporal Cloud
+Update the .env file with Temporal Cloud Credentials and set USE_CLOUD environment variable to Y
+
 
 The `package.json` file contains scripts for running the client, the Worker, and tests.
 
@@ -21,3 +27,4 @@ The `package.json` file contains scripts for running the client, the Worker, and
 1. Run `npm run format` to format your code according to the rules in `.prettierrc`.
 1. Run `npm run lint` to lint your code according to the rules in `eslintrc.js`.
 1. Run `npm test` to run the tests.
+
