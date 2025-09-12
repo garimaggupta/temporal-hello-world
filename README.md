@@ -19,7 +19,7 @@ Ensure USE_CLOUD environment variable is set to N in .env file.
 ## Connect to Temporal Cloud
 Update the .env file with Temporal Cloud Credentials and set USE_CLOUD environment variable to Y
 
-
+## Run Application
 The `package.json` file contains scripts for running the client, the Worker, and tests.
 
 1. In a shell, run `npm run start.watch` to start the Worker and reload it when code changes.
