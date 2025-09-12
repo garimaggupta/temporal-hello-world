@@ -1,4 +1,4 @@
-#Temporal Hello World
+# Temporal Hello World
 
 This is a sample hello-world application written using Temporal Typescript SDK
 
